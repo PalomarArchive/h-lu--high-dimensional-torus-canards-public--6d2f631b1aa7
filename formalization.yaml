@@ -1,0 +1,82 @@
+version: "v0.4"
+project:
+  name: "When does a torus canard lie on an invariant torus?"
+  description: >-
+    Complete Lean formalization of Theorems 1.1, 2.4 and 3.2 of the public
+    49-page manuscript. Theorem 1.1 constructs five-dimensional smooth
+    families with identical local canard passage, all parameter jets and
+    shrinking tori but different compact global containment. Theorem 2.4
+    establishes a strong local torus-canard passage at a simple fold in arbitrary
+    finite fast dimension with two slow variables. Theorem 3.2 establishes
+    a unique invariant return graph, its suspended torus, complete itinerary
+    orbits and a certified test at a prescribed phase.
+  authors: ["Haibo Lu"]
+  responsible_maintainers: ["Haibo Lu"]
+  license: "Apache-2.0"
+classification:
+  arxiv: ["math.DS"]
+  msc2020: ["34C45", "34E17", "37G15"]
+sources:
+  - title: "When does a torus canard lie on an invariant torus?"
+    authors: ["Haibo Lu"]
+    id: "10.5281/zenodo.25591203"
+    type: "paper"
+    location: "https://github.com/h-lu/high-dimensional-torus-canards-public/blob/76b4ffb2327733aaab45db40d58ee7265346c7fb/paper.pdf"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    note: "Signed 49-page edition, 24 December 2026; Theorems 1.1, 2.4 and 3.2. SHA256 ca9c97dcd2c6a5722a33ec2bd9368715680e380bcbdc91b25630108d0009948c."
+related_formalizations:
+  - id: "PALOMAR-2026-12-24-000030"
+    relationship: "adapts"
+    note: "Published four-dimensional source at 0d3fb9d0929a60e0195254a5728f2e29161c5767. The existing reusable libraries are retained; this prior theorem does not replace any of the three new results."
+status:
+  scope: "Three principal theorems of the paper. Further theorems are not claimed to be formalized."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: "Canard11.theorem_1_1"
+      file: "Canard11/Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+    - declaration: "Passage24.theorem_2_4"
+      file: "Passage24/Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+    - declaration: "Circuit32.theorem_3_2"
+      file: "Circuit32/Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      framework: "OpenAI Codex"
+      models: ["GPT-6.3 Astra"]
+      tool_setup: "Lean 4.36.0, frozen statements; pinned Mathlib and explicit source reuse."
+    - method: "agent"
+      framework: "Antigravity Orchestrator"
+      models: ["Neo Extra High"]
+      tool_setup: "Layered formal proofs; local builds, Lean axiom audits, leanchecker, Con-Ron and Nanoda."
+  notes: "AI-assisted formalization; the responsible author maintains and approves the submission. No independent human peer review of all formal proof steps is asserted."
+fidelity:
+  divergences: "The three original frozen statements and all mathematical source modules are unchanged. An aggregate Challenge combines their imports and closes their sections; aggregate Solution publicly imports the three complete proof entries. The correspondence file documents the coordinate choices and statement equivalence."
+review:
+  status: "agent-reviewed"
+  notes: "All three exact signatures passed local Lean compilation and independent kernel checks, and local Comparator on pre-exported declarations without its protected sandbox. Official full Palomar verification and editorial review are not yet claimed."
+alignment:
+  statements:
+    - source: "Theorem 1.1"
+      lean: "Canard11.theorem_1_1"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 2.4"
+      lean: "Passage24.theorem_2_4"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 3.2"
+      lean: "Circuit32.theorem_3_2"
+      module: "Solution"
+      status: "proved"

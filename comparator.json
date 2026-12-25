@@ -1,0 +1,10 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Canard11.theorem_1_1",
+    "Passage24.theorem_2_4",
+    "Circuit32.theorem_3_2"
+  ],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"]
+}

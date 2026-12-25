@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Passage24.Challenge",
+  "solution_module": "Passage24.Solution",
+  "theorem_names": [
+    "Passage24.theorem_2_4"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

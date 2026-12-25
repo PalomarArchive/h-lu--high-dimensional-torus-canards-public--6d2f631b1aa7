@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Canard11.Challenge",
+  "solution_module": "Canard11.Solution",
+  "theorem_names": [
+    "Canard11.theorem_1_1"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

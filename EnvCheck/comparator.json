@@ -1,0 +1,6 @@
+{
+  "challenge_module": "EnvCheck.Challenge",
+  "solution_module": "EnvCheck.Solution",
+  "theorem_names": ["canard_environment_test"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

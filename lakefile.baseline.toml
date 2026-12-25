@@ -1,0 +1,32 @@
+name = "TorusCanards"
+version = "0.1.0"
+defaultTargets = ["Canard11.Challenge", "Passage24.Challenge", "Circuit32.Challenge"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "PaperLib"
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, maxSynthPendingDepth = 3, maxHeartbeats = 2000000, warningAsError = true }
+
+[[lean_lib]]
+name = "I41"
+leanOptions = { relaxedAutoImplicit = false }
+
+[[lean_lib]]
+name = "ToralFSN"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "EnvCheck"
+
+[[lean_lib]]
+name = "Canard11"
+
+[[lean_lib]]
+name = "Passage24"
+
+[[lean_lib]]
+name = "Circuit32"

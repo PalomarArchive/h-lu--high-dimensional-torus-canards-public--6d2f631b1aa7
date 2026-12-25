@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Circuit32.Challenge",
+  "solution_module": "Circuit32.Solution",
+  "theorem_names": [
+    "Circuit32.theorem_3_2"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
