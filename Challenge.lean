@@ -366,6 +366,46 @@ open scoped ContDiff
 
 namespace Passage24
 
+-- Preserve the original isolated Challenge instance selection after merging imports.
+attribute [local instance 2000] NormedField.toNormedSpace
+
+-- Preserve the two automatically generated proof witnesses byte-for-byte at the
+-- expression level. This explicit block is the original compiler-generated
+-- instance term from the isolated Passage24 statement, not a mathematical change.
+theorem layer._proof_1 : Nat.AtLeastTwo (1 + 1) :=
+  @Nat.instAtLeastTwoHAddOfNat 1 (@Nat.instNeZeroSucc 0)
+theorem flight._proof_1 : type_of% @Canard11.flight._proof_1 :=
+  fun {E : Type} [inst : NormedAddCommGroup.{0} E] [inst_1 : @NormedSpace.{0, 0} Real E Real.normedField (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst)] => @Prod.continuousSMul.{0, 0, 0} Real Real E (@UniformSpace.toTopologicalSpace.{0} Real (@PseudoMetricSpace.toUniformSpace.{0} Real
+  (@SeminormedRing.toPseudoMetricSpace.{0} Real (@SeminormedCommRing.toSeminormedRing.{0} Real (@NormedCommRing.toSeminormedCommRing.{0} Real (@NormedField.toNormedCommRing.{0} Real (@NontriviallyNormedField.toNormedField.{0} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField))))))))
+  (@UniformSpace.toTopologicalSpace.{0} Real (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace)) (@UniformSpace.toTopologicalSpace.{0} E (@PseudoMetricSpace.toUniformSpace.{0} E (@SeminormedAddCommGroup.toPseudoMetricSpace.{0} E (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst))))
+  (@SemigroupAction.toSMul.{0, 0} Real Real (@Monoid.toSemigroup.{0} Real (@Semiring.toMonoid.{0} Real (@CommSemiring.toSemiring.{0} Real (@Semifield.toCommSemiring.{0} Real (@Field.toSemifield.{0} Real (@NormedField.toField.{0} Real (@NontriviallyNormedField.toNormedField.{0} Real
+  (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField)))))))) (@MulAction.toSemigroupAction.{0, 0} Real Real (@Semiring.toMonoid.{0} Real (@CommSemiring.toSemiring.{0} Real (@Semifield.toCommSemiring.{0} Real (@Field.toSemifield.{0} Real (@NormedField.toField.{0} Real
+  (@NontriviallyNormedField.toNormedField.{0} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField))))))) (@DistribMulAction.toMulAction.{0, 0} Real Real (@Semiring.toMonoid.{0} Real (@CommSemiring.toSemiring.{0} Real (@Semifield.toCommSemiring.{0} Real (@Field.toSemifield.{0} Real
+  (@NormedField.toField.{0} Real (@NontriviallyNormedField.toNormedField.{0} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField))))))) (@AddCommMonoid.toAddMonoid.{0} Real Real.instAddCommMonoid) (@Module.toDistribMulAction.{0, 0} Real Real (@CommSemiring.toSemiring.{0} Real
+  (@Semifield.toCommSemiring.{0} Real (@Field.toSemifield.{0} Real (@NormedField.toField.{0} Real (@NontriviallyNormedField.toNormedField.{0} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField)))))) Real.instAddCommMonoid (@Semiring.toModule.{0} Real (@CommSemiring.toSemiring.{0} Real
+  (@Semifield.toCommSemiring.{0} Real (@Field.toSemifield.{0} Real (@NormedField.toField.{0} Real (@NontriviallyNormedField.toNormedField.{0} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField))))))))))) (@SemigroupAction.toSMul.{0, 0} Real E (@Monoid.toSemigroup.{0} Real
+  (@Semiring.toMonoid.{0} Real (@CommSemiring.toSemiring.{0} Real (@Semifield.toCommSemiring.{0} Real (@Field.toSemifield.{0} Real (@NormedField.toField.{0} Real (@NontriviallyNormedField.toNormedField.{0} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField))))))))
+  (@MulAction.toSemigroupAction.{0, 0} Real E (@Semiring.toMonoid.{0} Real (@CommSemiring.toSemiring.{0} Real (@Semifield.toCommSemiring.{0} Real (@Field.toSemifield.{0} Real (@NormedField.toField.{0} Real (@NontriviallyNormedField.toNormedField.{0} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real
+  Real.denselyNormedField))))))) (@DistribMulAction.toMulAction.{0, 0} Real E (@Semiring.toMonoid.{0} Real (@CommSemiring.toSemiring.{0} Real (@Semifield.toCommSemiring.{0} Real (@Field.toSemifield.{0} Real (@NormedField.toField.{0} Real (@NontriviallyNormedField.toNormedField.{0} Real
+  (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField))))))) (@AddCommMonoid.toAddMonoid.{0} E (@AddCommGroup.toAddCommMonoid.{0} E (@NormedAddCommGroup.toAddCommGroup.{0} E inst))) (@Module.toDistribMulAction.{0, 0} Real E (@CommSemiring.toSemiring.{0} Real (@Semifield.toCommSemiring.{0}
+  Real (@Field.toSemifield.{0} Real (@NormedField.toField.{0} Real (@NontriviallyNormedField.toNormedField.{0} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField)))))) (@AddCommGroup.toAddCommMonoid.{0} E (@NormedAddCommGroup.toAddCommGroup.{0} E inst)) (@NormedSpace.toModule.{0, 0}
+  Real E Real.normedField (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst) inst_1))))) (@IsModuleTopology.toContinuousSMul.{0, 0} Real (@UniformSpace.toTopologicalSpace.{0} Real (@PseudoMetricSpace.toUniformSpace.{0} Real (@SeminormedRing.toPseudoMetricSpace.{0} Real (@SeminormedCommRing.toSeminormedRing.{0}
+  Real (@NormedCommRing.toSeminormedCommRing.{0} Real (@NormedField.toNormedCommRing.{0} Real (@NontriviallyNormedField.toNormedField.{0} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField)))))))) Real Real.instAdd (@SemigroupAction.toSMul.{0, 0} Real Real (@Monoid.toSemigroup.{0} Real
+  (@Semiring.toMonoid.{0} Real (@CommSemiring.toSemiring.{0} Real (@Semifield.toCommSemiring.{0} Real (@Field.toSemifield.{0} Real (@NormedField.toField.{0} Real (@NontriviallyNormedField.toNormedField.{0} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField))))))))
+  (@MulAction.toSemigroupAction.{0, 0} Real Real (@Semiring.toMonoid.{0} Real (@CommSemiring.toSemiring.{0} Real (@Semifield.toCommSemiring.{0} Real (@Field.toSemifield.{0} Real (@NormedField.toField.{0} Real (@NontriviallyNormedField.toNormedField.{0} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real
+  Real.denselyNormedField))))))) (@DistribMulAction.toMulAction.{0, 0} Real Real (@Semiring.toMonoid.{0} Real (@CommSemiring.toSemiring.{0} Real (@Semifield.toCommSemiring.{0} Real (@Field.toSemifield.{0} Real (@NormedField.toField.{0} Real (@NontriviallyNormedField.toNormedField.{0} Real
+  (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField))))))) (@AddCommMonoid.toAddMonoid.{0} Real Real.instAddCommMonoid) (@Module.toDistribMulAction.{0, 0} Real Real (@CommSemiring.toSemiring.{0} Real (@Semifield.toCommSemiring.{0} Real (@Field.toSemifield.{0} Real (@NormedField.toField.{0}
+  Real (@NontriviallyNormedField.toNormedField.{0} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField)))))) Real.instAddCommMonoid (@Semiring.toModule.{0} Real (@CommSemiring.toSemiring.{0} Real (@Semifield.toCommSemiring.{0} Real (@Field.toSemifield.{0} Real (@NormedField.toField.{0}
+  Real (@NontriviallyNormedField.toNormedField.{0} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField))))))))))) (@UniformSpace.toTopologicalSpace.{0} Real (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace)) (@IsTopologicalSemiring.toIsModuleTopology.{0} Real
+  Real.semiring (@UniformSpace.toTopologicalSpace.{0} Real (@PseudoMetricSpace.toUniformSpace.{0} Real (@SeminormedRing.toPseudoMetricSpace.{0} Real (@SeminormedCommRing.toSeminormedRing.{0} Real (@NormedCommRing.toSeminormedCommRing.{0} Real (@NormedField.toNormedCommRing.{0} Real
+  (@NontriviallyNormedField.toNormedField.{0} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField)))))))) (@IsTopologicalRing.toIsTopologicalSemiring.{0} Real (@UniformSpace.toTopologicalSpace.{0} Real (@PseudoMetricSpace.toUniformSpace.{0} Real (@SeminormedRing.toPseudoMetricSpace.{0}
+  Real (@SeminormedCommRing.toSeminormedRing.{0} Real (@NormedCommRing.toSeminormedCommRing.{0} Real (@NormedField.toNormedCommRing.{0} Real (@NontriviallyNormedField.toNormedField.{0} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField))))))))
+  (@NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing.{0} Real (@NonUnitalCommRing.toNonUnitalNonAssocCommRing.{0} Real (@CommRing.toNonUnitalCommRing.{0} Real Real.commRing))) instIsTopologicalRingReal))) (@PolynormableSpace.continuousSMul.{0, 0} Real E Real.normedField (@NormedAddCommGroup.toAddCommGroup.{0} E inst)
+  (@NormedSpace.toModule.{0, 0} Real E Real.normedField (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst) inst_1) (@UniformSpace.toTopologicalSpace.{0} E (@PseudoMetricSpace.toUniformSpace.{0} E (@SeminormedAddCommGroup.toPseudoMetricSpace.{0} E (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst))))
+  (@instPolynormableSpaceOfIsNormableSpace.{0, 0} Real E Real.normedField (@NormedAddCommGroup.toAddCommGroup.{0} E inst) (@NormedSpace.toModule.{0, 0} Real E Real.normedField (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst) inst_1) (@UniformSpace.toTopologicalSpace.{0} E (@PseudoMetricSpace.toUniformSpace.{0}
+  E (@SeminormedAddCommGroup.toPseudoMetricSpace.{0} E (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst)))) (@instIsNormableSpace.{0, 0} Real E Real.normedField (@NormedAddCommGroup.toSeminormedAddCommGroup.{0} E inst) inst_1)))
+attribute [local instance 2000] layer._proof_1 flight._proof_1
+
 /-- Coordinates (x,z) on the layer. -/
 abbrev Plane := ℝ × ℝ
 /-- Coordinates (x,y,z) in a centre slice. -/
@@ -713,6 +753,9 @@ open Set Filter Topology
 open scoped Manifold
 
 namespace Circuit32
+
+-- Preserve the original isolated Challenge instance selection after merging imports.
+attribute [local instance 2000] NormedField.toNormedSpace
 
 /-- Equality on the phase circle of circumference one. -/
 def same (x y : ℝ) : Prop := ∃ k : ℤ, y = x + k

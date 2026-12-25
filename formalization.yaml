@@ -62,7 +62,7 @@ automation:
       tool_setup: "Layered formal proofs; local builds, Lean axiom audits, leanchecker, Con-Ron and Nanoda."
   notes: "AI-assisted formalization; the responsible author maintains and approves the submission. No independent human peer review of all formal proof steps is asserted."
 fidelity:
-  divergences: "The three original frozen statements and all mathematical source modules are unchanged. An aggregate Challenge combines their imports and closes their sections; aggregate Solution publicly imports the three complete proof entries. The correspondence file documents the coordinate choices and statement equivalence."
+  divergences: "The three original frozen statements and all mathematical source modules are unchanged. An aggregate Challenge combines their imports, closes their sections, and explicitly preserves the isolated Mathlib instance resolution and two compiler-generated proof witnesses; aggregate Solution publicly imports the three complete proof entries. All 409 declaration types and non-target values match structurally. The correspondence file documents the coordinate choices and statement equivalence."
 review:
   status: "agent-reviewed"
   notes: "All three exact signatures passed local Lean compilation and independent kernel checks, and local Comparator on pre-exported declarations without its protected sandbox. Official full Palomar verification and editorial review are not yet claimed."
